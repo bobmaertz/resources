@@ -1,0 +1,4 @@
+[github]
+url = https://github.com/bobmaertz/resources.git
+email = your_email@example.com
+token = your_git_token
