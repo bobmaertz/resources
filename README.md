@@ -47,3 +47,4 @@ Last Updated: 2025-12-19
 ### Golang
 - [Contexts in Context](https://www.youtube.com/watch?v=GhRG_7X4BPI) - Matt Heath @ LondonGophers
     - I reference this every so often when I need a refresher on design patterns around the Go context. 
+https://www.theengineeringmanager.com/
